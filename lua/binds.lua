@@ -18,8 +18,8 @@ map("n", "o", function()
 	end
 end, { remap = true })
 
--- noh
-map("n", ",", "<cmd>noh<CR>")
+-- CTRL-L -> comma
+map("n", ",", "<C-l>", { remap = true })
 
 -- yank cursor stays in place
 vim.keymap.set("x", "y", "ygv<Esc>")
@@ -73,8 +73,8 @@ map("v", "<leader>s", function()
 			local opts2 = { prompt = string.format("Query substitute %s with: ", word1), scope = "buffer" }
 			vim.ui.input(opts2, function(word2)
 				if word2 ~= nil then
-					local str = string.format(":s/\\<%s\\>/%s/gI<Enter>", word1, word2)
-					feed(str)
+					local keys = string.format(":s/%s/%s/gI", word1, word2)
+					feed(keys)
 				end
 			end)
 		end
@@ -105,6 +105,7 @@ map("n", "<leader>wtv", "<C-w>v:te<CR>")
 map("n", "<leader>wts", "<C-w>s:te<CR>")
 map("n", "<leader>wev", "<C-w>v:e .<CR>")
 map("n", "<leader>wes", "<C-w>s:e .<CR>")
+map("n", "<leader>wQ", ":only")
 
 -- window resizing
 map("n", "<C-w>>", "<C-w>2><C-w>", { remap = true })

@@ -1,2 +1,2 @@
 - custom colorscheme
-- multiple cursor (emacs) magic
+- dir.lua create files and directories

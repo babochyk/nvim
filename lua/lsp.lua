@@ -7,7 +7,7 @@ vim.pack.add({
 local servers = {
 	["pylsp"] = {},
   ["jdtls"] = {
-		root_dir = vim.fs.root(0, {'gradlew', '.git', 'mvnw', 'r.sh'}),
+		root_dir = vim.fs.root(0, {'gradlew', '.git', 'mvnw', 'bj.sh'}),
 	},
 	["clangd"] = {},
 	["lua_ls"] = {
