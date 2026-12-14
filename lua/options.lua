@@ -33,6 +33,7 @@ local g = {
 	maplocalleader = "\\",
 	netrw_banner = 0,
 	netrw_keepdir = 1,
+	netrw_sort_sequence = "[/]$",
 	neovide_position_animation_length = 0,
 	neovide_cursor_animation_length = 0.00,
 	neovide_cursor_trail_size = 0,

@@ -48,8 +48,8 @@ map("v", "<A-j>", ":m '>+1<CR>gv=gv")
 map("v", "<A-k>", ":m '<-2<CR>gv=gv")
 
 -- "formatting"
-map("n", "<leader>f", "<A-j><A-k>", { remap = true })
-map("v", "<leader>f", "<A-j><A-k>", { remap = true })
+map("n", "<leader>f", "=", { remap = true })
+map("v", "<leader>f", "=", { remap = true })
 
 -- horizontal line movement qol
 map("v", "<", "<gv")
@@ -89,7 +89,8 @@ end)
 
 -- netrw
 map("n", "<leader>e", function()
-	vim.cmd.e(".")
+	vim.cmd.packadd("netrw")
+	vim.cmd.Ex(".")
 end)
 
 -- tabpages
@@ -98,6 +99,7 @@ map("n", "<leader>th", ":tabnext -1<CR>")
 map("n", "<leader>tl", ":tabnext<CR>")
 map("n", "<leader>tq", ":tabclose<CR>")
 map("n", "<leader>tQ", ":tabonly<CR>")
+map("n", "<leader>tt", ":tabnew<CR>:te<CR>")
 
 -- windows
 map("n", "<leader>w", "<C-w>", { remap = true })
