@@ -107,7 +107,7 @@ map("n", "<leader>wtv", "<C-w>v:te<CR>")
 map("n", "<leader>wts", "<C-w>s:te<CR>")
 map("n", "<leader>wev", "<C-w>v:e .<CR>")
 map("n", "<leader>wes", "<C-w>s:e .<CR>")
-map("n", "<leader>wQ", ":only")
+map("n", "<leader>wQ", ":only<CR>")
 
 -- window resizing
 map("n", "<C-w>>", "<C-w>2><C-w>", { remap = true })
