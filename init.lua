@@ -1,6 +1,6 @@
 require("options")
-require("compile");
-require("binds")
+require("compile")
 require("lsp")
+require("binds")
 
 vim.cmd.colorscheme("default")

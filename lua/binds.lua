@@ -4,6 +4,9 @@ local function feed(keystr)
 	vim.api.nvim_feedkeys(keys, "n", false)
 end
 
+-- man
+map("n", "<leader>m", ":Man ")
+
 -- oO
 map("n", "O", function()
 	local count = vim.v.count1
@@ -22,7 +25,7 @@ end, { remap = true })
 map("n", ",", "<C-l>", { remap = true })
 
 -- yank cursor stays in place
-vim.keymap.set("x", "y", "ygv<Esc>")
+map("x", "y", "ygv<Esc>")
 
 -- clone
 map("n", "<C-k>", function()
@@ -83,13 +86,11 @@ end)
 
 -- undo tree
 map("n", "<leader>u", function()
-	vim.cmd.packadd("nvim.undotree")
 	require("undotree").open()
 end)
 
 -- netrw
 map("n", "<leader>e", function()
-	vim.cmd.packadd("netrw")
 	vim.cmd.Ex(".")
 end)
 
@@ -105,8 +106,8 @@ map("n", "<leader>tt", ":tabnew<CR>:te<CR>")
 map("n", "<leader>w", "<C-w>", { remap = true })
 map("n", "<leader>wtv", "<C-w>v:te<CR>")
 map("n", "<leader>wts", "<C-w>s:te<CR>")
-map("n", "<leader>wev", "<C-w>v:e .<CR>")
-map("n", "<leader>wes", "<C-w>s:e .<CR>")
+map("n", "<leader>wev", "<C-w>v:Ex .<CR>")
+map("n", "<leader>wes", "<C-w>s:Ex .<CR>")
 map("n", "<leader>wQ", ":only<CR>")
 
 -- window resizing

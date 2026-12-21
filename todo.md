@@ -1,2 +1,3 @@
 - custom colorscheme
-- dir.lua create files and directories
+- make c-j and c-k not shit in yank
+- :Nvim-Todo or something shortcut
